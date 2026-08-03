@@ -1,0 +1,83 @@
+/* theme.css
+   Tiga identitas visual PRIDE. Bukan cuma ganti warna -- tiap persona
+   punya logika visual sendiri:
+     sloth : asisten AI biasa, tenang, minim gesekan kognitif
+     pride : HUD gaya Jarvis, teknikal, radial, glow
+     lust  : gaya "AI akuntan" -- ledger, presisi, grid rapat
+*/
+
+:root {
+  --radius-base: 10px;
+  --transition-persona: 320ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---------- SLOTH ---------- */
+[data-persona="sloth"] {
+  --bg: #f3f1ec;
+  --surface: #ffffff;
+  --text-primary: #2b2a28;
+  --text-muted: #7a7670;
+  --accent: #4b5d6b;
+  --accent-soft: #dde4e6;
+  --border: #e4e0d8;
+  --font-display: ui-rounded, "SF Pro Rounded", "Segoe UI", sans-serif;
+  --font-body: ui-rounded, "Segoe UI", sans-serif;
+  --radius: 16px;
+  --bubble-user-bg: #4b5d6b;
+  --bubble-user-fg: #ffffff;
+  --bubble-ai-bg: #ffffff;
+  --bubble-ai-fg: #2b2a28;
+}
+
+/* ---------- PRIDE (Jarvis-like HUD) ---------- */
+[data-persona="pride"] {
+  --bg: #06090c;
+  --surface: #0c1116;
+  --text-primary: #d7f6ff;
+  --text-muted: #5f8a97;
+  --accent: #3fe0ff;
+  --accent-soft: #0f2c33;
+  --accent-warn: #ff8a3d;
+  --border: #163038;
+  --font-display: "Orbitron", ui-monospace, "SF Mono", Consolas, monospace;
+  --font-body: ui-monospace, "SF Mono", Consolas, monospace;
+  --radius: 4px;
+  --bubble-user-bg: #0f2c33;
+  --bubble-user-fg: #3fe0ff;
+  --bubble-ai-bg: transparent;
+  --bubble-ai-fg: #d7f6ff;
+}
+
+/* ---------- LUST (AI akuntan) ---------- */
+[data-persona="lust"] {
+  --bg: #f6f7f4;
+  --surface: #ffffff;
+  --text-primary: #16241c;
+  --text-muted: #5c6b60;
+  --accent: #1f6b3f;
+  --accent-soft: #e5efe7;
+  --border: #d7ded9;
+  --font-display: ui-serif, Georgia, "Times New Roman", serif;
+  --font-body: ui-sans-serif, "Segoe UI", Arial, sans-serif;
+  --radius: 2px;
+  --bubble-user-bg: #1f6b3f;
+  --bubble-user-fg: #ffffff;
+  --bubble-ai-bg: #eef2ef;
+  --bubble-ai-fg: #16241c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  transition: background var(--transition-persona), color var(--transition-persona);
+}

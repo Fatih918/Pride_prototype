@@ -1,0 +1,13 @@
+[package]
+name = "pride-installer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27"          # GUI wizard ringan, single binary, tanpa runtime tambahan
+dirs = "5.0"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true

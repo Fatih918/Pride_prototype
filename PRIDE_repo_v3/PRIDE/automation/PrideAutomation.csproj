@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>false</UseWindowsForms>
+    <RootNamespace>PrideAutomation</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Cukup pakai P/Invoke ke user32.dll untuk kontrol window/input,
+       tidak perlu dependency eksternal untuk operasi dasar ini. -->
+
+</Project>
